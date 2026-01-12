@@ -1,6 +1,6 @@
-# Project Name
+# Digital Sat Marketig
 
-A modern web application built with React + Vite.
+A modern app for campaign tracer lead and some analytic stuff for digital marketing
 
 ## Technologies Used
 
